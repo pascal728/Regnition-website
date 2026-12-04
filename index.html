@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Regnition, design controls for Jira Cloud</title><style>
+:root{--bg:#0b100f;--panel:#111816;--line:#1f2a27;--txt:#dfe7e3;--mut:#8a9a95;--lime:#c4f54a;--teal:#5fe0c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;line-height:1.6;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;background-attachment:fixed}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+header{position:sticky;top:0;background:rgba(11,16,15,.92);border-bottom:1px solid var(--line);z-index:2}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;max-width:960px;margin:0 auto}
+.logo{font-family:ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:.18em;color:var(--lime);text-decoration:none}
+nav a{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);text-decoration:none;margin-left:22px}
+nav a:hover{color:var(--teal)}
+main{max-width:960px;margin:0 auto;padding:40px 24px}
+.boot{font-family:ui-monospace,Menlo,monospace;color:var(--teal);font-size:13px;letter-spacing:.14em;min-height:1.6em}
+.boot::after{content:"_";animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:14px 0 18px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--lime)}
+.lead{font-size:19px;color:var(--mut);max-width:680px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.chip{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--lime);color:var(--lime);padding:7px 12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:1px solid var(--line);background:var(--panel);margin:34px 0}
+.stat{padding:20px 22px;border-right:1px solid var(--line)}.stat:last-child{border-right:0}
+.stat b{display:block;font-family:ui-monospace,Menlo,monospace;font-size:30px;color:var(--lime)}
+.stat span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 50px}
+.btn{font-family:ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:15px 26px;text-decoration:none}
+.btn.fill{background:var(--lime);color:#0b100f}.btn.line{border:1px solid var(--teal);color:var(--teal)}
+h2{font-family:ui-monospace,Menlo,monospace;font-size:26px;letter-spacing:.04em;margin:56px 0 18px}
+h2::before{content:"// ";color:#3a4a45}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{border:1px solid var(--line);background:var(--panel);padding:20px 22px;position:relative}
+.card .tag{position:absolute;top:-10px;left:16px;background:var(--bg);padding:0 8px;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.14em;color:var(--teal)}
+.card h3{margin:6px 0 6px;font-family:ui-monospace,Menlo,monospace;color:var(--lime);font-size:16px}
+.card p{margin:0;color:var(--txt);font-size:15px}
+.term{border:1px solid var(--line);background:#070b0a;padding:18px 22px;font-family:ui-monospace,Menlo,monospace;font-size:14px;color:var(--mut)}
+.term .ok{color:var(--lime)}.term .k{color:var(--teal)}
+.doc h2{font-size:20px}.doc h3{font-size:14px;color:var(--teal);margin:16px 0 2px;font-family:ui-monospace,Menlo,monospace;letter-spacing:.06em}
+.doc p{color:#c9d3cf}.doc a,main a{color:var(--teal)}
+footer{border-top:1px solid var(--line);background:rgba(11,16,15,.92)}
+footer .wrap{max-width:960px;margin:0 auto;padding:18px 24px;font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--mut);letter-spacing:.08em}
+footer a{color:var(--mut);margin-right:18px}
+.founders{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}@media(max-width:620px){.founders{grid-template-columns:1fr}}
+.founders .card{display:flex;flex-direction:column;min-height:190px}.founders .card p:last-child{margin-top:auto!important;padding-top:12px}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="index.html">REGNITION</a><nav><a href="index.html">Product</a></nav></div></header>
+<main class=""><div class="boot" id="boot">&gt; </div>
+<h1>Build medical software fast. <em>Stay audit-ready</em> the whole way.</h1>
+<p class="lead">When your software is a medical device, regulators want proof. What must it do, how did you build it, how did you test it, and what changed in each version? Most teams keep that proof by hand in Jira and spreadsheets. Regnition keeps it for you, inside the Jira you already use.</p>
+<div class="chips"><span class="chip">For SaMD and AI medical devices</span><span class="chip">Runs inside your Jira</span><span class="chip">Built on Atlassian Forge</span></div>
+<div class="stats"><div class="stat"><b>ISO 13485</b><span>Proven in real audits</span></div><div class="stat"><b>IEC 62304</b><span>Trace from user need to test</span></div><div class="stat"><b>0 bytes</b><span>Leave your Atlassian cloud</span></div></div>
+<div class="cta"><a class="btn fill" href="mailto:regnition.support@gmail.com">Get in touch &rarr;</a><a class="btn line" href="privacy.html">Data security</a></div>
+<h2>THE_PROBLEM</h2>
+<div class="grid">
+<div class="card"><span class="tag">PROOF</span><h3>Every feature needs a paper trail</h3><p>For a medical device, it is not enough that the software works. You must show that every user need became a requirement, every requirement was designed and tested, and every change was reviewed.</p></div>
+<div class="card"><span class="tag">MANUAL</span><h3>The trail is kept by hand</h3><p>In most teams someone links tickets, sets versions and checks lists before every release. One missed link stays hidden until an auditor finds it, often months later.</p></div>
+<div class="card"><span class="tag">SPEED</span><h3>AI makes it faster and harder</h3><p>Teams now ship weekly, and AI writes code and requirements in minutes. The paperwork does not scale with that pace, so quality teams become the bottleneck.</p></div>
+</div>
+<h2>IN_PLAIN_WORDS</h2>
+<div class="term"><span class="k">design control</span> &nbsp;the documented chain from a user need to a requirement, a design and a test<br><span class="k">traceability</span> &nbsp;being able to follow that chain in both directions, for every version<br><span class="k">change control</span> &nbsp;proof that every change was assessed before it was made<br><span class="k">release</span> &nbsp;the frozen set of everything that shipped in one version</div>
+<p>Standards such as ISO 13485 and IEC 62304 ask for exactly this. Regnition turns it from a manual chore into something that happens while your team works.</p>
+<h2>HOW_REGNITION_HELPS</h2>
+<div class="grid">
+<div class="card"><span class="tag">CHANGE</span><h3>Every change knows its impact</h3><p>When someone plans a change, Regnition shows which requirements, designs and tests it touches and asks for a decision on each. Nothing drifts silently.</p></div>
+<div class="card"><span class="tag">TRACE</span><h3>The trail builds itself</h3><p>Requirements, designs and tests are created from the right place and linked as they are written. The audit trail grows with the work instead of being rebuilt before the audit.</p></div>
+<div class="card"><span class="tag">BUGS</span><h3>Bugs land where they belong</h3><p>Every bug is tied to the requirement it breaks and the version it was found in. Your risk picture stays honest instead of getting lost in a backlog.</p></div>
+<div class="card"><span class="tag">RELEASE</span><h3>Releases you can defend</h3><p>One step collects, checks and versions everything that ships. What was released, why, and how it was tested is answered before anyone asks.</p></div>
+</div>
+<h2>WHERE_IT_IS_GOING</h2>
+<p>Software is no longer written only by people. AI agents draft requirements, write code and open tickets, and regulated teams need the same control over that work as over their own. Regnition is built to become that control layer.</p>
+<div class="grid">
+<div class="card"><span class="tag">ROADMAP</span><h3>A quality gate for requirements</h3><p>Every new requirement is checked before it enters the system. Is it clear, is it testable, is it linked to a user need? Weak requirements are stopped at the door, not found in the audit.</p></div>
+<div class="card"><span class="tag">ROADMAP</span><h3>Agents under design control</h3><p>AI agents connect to Regnition and pass the same gate as humans. Their changes arrive reviewed, traced and versioned, so a team can let agents build without losing the evidence.</p></div>
+</div>
+<h2>WHERE_IS_MY_DATA</h2>
+<p>In your own Jira, and nowhere else. Regnition runs on Atlassian Forge inside your Atlassian site. It has no server, database or storage of its own, it sends no ticket content to us or anyone else, and it uses no tracking or analytics. Read the full <a href="privacy.html">data security and privacy statement</a>.</p>
+<h2>GET_IN_TOUCH</h2>
+<p>Regnition is currently used together with selected teams. If you want to learn more or try it in your own Jira, write to us.</p>
+<div class="grid founders" style="margin:22px 0">
+<div class="card"><span class="tag">FOUNDER</span><h3>Christoph Herbert</h3><p>HealthTech Builder &amp; Fractional CRO + CPO<br><span class="mono" style="color:var(--mut);font-size:13px">Startups &amp; Scale-ups │ SaMD, AIaMD, DiGA, DTx</span></p><p style="margin-top:12px"><a class="mono" href="https://www.linkedin.com/in/christophherbert/" target="_blank" rel="noopener">LINKEDIN &rarr;</a></p></div>
+<div class="card"><span class="tag">FOUNDER</span><h3>Pascal Werner</h3><p>Medical Device Regulatory Consulting<br><span class="mono" style="color:var(--mut);font-size:13px">DTx, AI, SaMD, DiGA │ Berlin and Raleigh, NC</span></p><p style="margin-top:12px"><a class="mono" href="https://www.linkedin.com/in/pascalwerner/" target="_blank" rel="noopener">LINKEDIN &rarr;</a></p></div>
+</div>
+<div class="cta"><a class="btn fill" href="mailto:regnition.support@gmail.com">Contact us &rarr;</a></div>
+<script>
+(function(){var t="INITIALIZING DESIGN_CONTROL_ENGINE...",e=document.getElementById("boot"),i=0;
+function s(){if(i<=t.length){e.textContent="> "+t.slice(0,i++);setTimeout(s,45)}}s();})();
+</script></main>
+<footer><div class="wrap"><a href="privacy.html">DATA_SECURITY_AND_PRIVACY</a><a href="imprint.html">IMPRINT</a>CONTACT <a href="mailto:regnition.support@gmail.com">regnition.support@gmail.com</a></div></footer></body></html>

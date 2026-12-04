@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Regnition, data security and privacy</title><style>
+:root{--bg:#0b100f;--panel:#111816;--line:#1f2a27;--txt:#dfe7e3;--mut:#8a9a95;--lime:#c4f54a;--teal:#5fe0c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;line-height:1.6;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;background-attachment:fixed}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+header{position:sticky;top:0;background:rgba(11,16,15,.92);border-bottom:1px solid var(--line);z-index:2}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;max-width:960px;margin:0 auto}
+.logo{font-family:ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:.18em;color:var(--lime);text-decoration:none}
+nav a{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);text-decoration:none;margin-left:22px}
+nav a:hover{color:var(--teal)}
+main{max-width:960px;margin:0 auto;padding:40px 24px}
+.boot{font-family:ui-monospace,Menlo,monospace;color:var(--teal);font-size:13px;letter-spacing:.14em;min-height:1.6em}
+.boot::after{content:"_";animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:14px 0 18px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--lime)}
+.lead{font-size:19px;color:var(--mut);max-width:680px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.chip{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--lime);color:var(--lime);padding:7px 12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:1px solid var(--line);background:var(--panel);margin:34px 0}
+.stat{padding:20px 22px;border-right:1px solid var(--line)}.stat:last-child{border-right:0}
+.stat b{display:block;font-family:ui-monospace,Menlo,monospace;font-size:30px;color:var(--lime)}
+.stat span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 50px}
+.btn{font-family:ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;padding:15px 26px;text-decoration:none}
+.btn.fill{background:var(--lime);color:#0b100f}.btn.line{border:1px solid var(--teal);color:var(--teal)}
+h2{font-family:ui-monospace,Menlo,monospace;font-size:26px;letter-spacing:.04em;margin:56px 0 18px}
+h2::before{content:"// ";color:#3a4a45}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{border:1px solid var(--line);background:var(--panel);padding:20px 22px;position:relative}
+.card .tag{position:absolute;top:-10px;left:16px;background:var(--bg);padding:0 8px;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.14em;color:var(--teal)}
+.card h3{margin:6px 0 6px;font-family:ui-monospace,Menlo,monospace;color:var(--lime);font-size:16px}
+.card p{margin:0;color:var(--txt);font-size:15px}
+.term{border:1px solid var(--line);background:#070b0a;padding:18px 22px;font-family:ui-monospace,Menlo,monospace;font-size:14px;color:var(--mut)}
+.term .ok{color:var(--lime)}.term .k{color:var(--teal)}
+.doc h2{font-size:20px}.doc h3{font-size:14px;color:var(--teal);margin:16px 0 2px;font-family:ui-monospace,Menlo,monospace;letter-spacing:.06em}
+.doc p{color:#c9d3cf}.doc a,main a{color:var(--teal)}
+footer{border-top:1px solid var(--line);background:rgba(11,16,15,.92)}
+footer .wrap{max-width:960px;margin:0 auto;padding:18px 24px;font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--mut);letter-spacing:.08em}
+footer a{color:var(--mut);margin-right:18px}
+</style></head><body>
+<header><div class="wrap"><a class="logo" href="index.html">REGNITION</a><nav><a href="index.html">Product</a></nav></div></header>
+<main class="doc">
+<h1>Data security and privacy</h1>
+<p><b>Regnition for Jira Cloud</b></p>
+<p>Version 1.0.0<br>Date 04.12.2026</p>
+
+<h2>1. Introduction</h2>
+<p>We take the protection of personal data seriously. This statement explains how the Regnition app handles data when your organisation uses it in its Jira Cloud site. It is written for administrators, data protection officers and users who want to know what happens to their data.</p>
+<p>Regnition is an app for Jira Cloud, built on Atlassian Forge. It helps teams manage design controls, change requests, bugs and releases inside their own Jira site.</p>
+<p>The short version is this. Regnition works only with data that already exists in your Jira site. Everything happens inside your own Atlassian site. Regnition has no server, database or storage of its own, and in normal operation no issue content or personal data is sent to us or to anyone else. The only exception is support, when your organisation asks us for help with a problem. Section 11 explains what happens then.</p>
+
+<h2>2. Who is responsible for the data</h2>
+<p>Your organisation decides to install Regnition and decides what data is kept in its Jira site. Your organisation is therefore the controller in the sense of Art. 4 No. 7 GDPR for the data the app works with.</p>
+<p>Atlassian hosts your Jira site and runs the app on its Forge platform. Atlassian acts under the agreement your organisation has with Atlassian.</p>
+<p>We are the vendor of the app. In normal operation no issue content leaves your Atlassian site, so we do not receive or store personal data from your use of the app. If we look into a problem on your organisation's request, we act on its behalf as a processor under Art. 28 GDPR, as described in section 11.</p>
+<p>In this statement, "we" means the Regnition team, which develops and supports the app. You can reach us at the contact address in section 15.</p>
+
+<h2>3. Your rights</h2>
+<p>As a person whose data is processed, you have the rights set out in Art. 15 to 21 and Art. 77 GDPR. These are the right of access, rectification, erasure, restriction of processing, data portability and objection, and the right to complain to a supervisory authority.</p>
+<p>Because the data stays in your organisation's Jira site, these rights are exercised towards your organisation as controller. We do not keep data about you outside your Jira site. We will support your organisation on request where it needs information about how the app works.</p>
+
+<h2>4. Consents</h2>
+<p>Regnition does not ask users for consent and does not process data on the basis of consent. It does not track users and does not use data for marketing.</p>
+
+<h2>5. Disclosure of data to third parties</h2>
+<p>Regnition does not disclose data to third parties. No issue content or personal data is sent to us or to any other recipient outside your Atlassian site.</p>
+
+<h2>6. Transfers to third countries</h2>
+<p>Regnition itself does not transfer data to any country. The data stays where Atlassian hosts your Jira site, according to your organisation's agreement and data residency settings with Atlassian.</p>
+
+<h2>7. Installing the app from the Atlassian Marketplace</h2>
+<p>Regnition is installed by a site administrator through the Atlassian Marketplace. Installation, licensing and billing are handled by Atlassian under its own terms and privacy policy. We do not receive personal data from this process beyond what Atlassian shares with vendors for licensing.</p>
+
+<h2>8. Use of the app, reading issue data</h2>
+<p>To show its panels, Regnition reads data from your Jira site.</p>
+<h3>Data processed</h3>
+<p>The app reads issues, fields, versions and links, for example change requests, bugs, design controls and their relations. These issues can contain personal data, such as the names of assignees, reporters and commenters, and names mentioned in issue text.</p>
+<h3>Purpose</h3>
+<p>The data is read so that users can see and manage design controls, changes, bugs and releases in one place.</p>
+<h3>Legal basis</h3>
+<p>The legal basis is set by your organisation as controller. It will usually be the legitimate interest in running its development and quality processes under Art. 6 (1) (f) GDPR, or the employment relationship with its staff.</p>
+<h3>Recipients</h3>
+<p>There are no recipients outside your Atlassian site. The data is only shown to users of your site who already have permission to see it in Jira.</p>
+<h3>Storage period</h3>
+<p>Regnition does not keep a copy of the data. It reads the data when a panel is opened and does not store it anywhere else.</p>
+
+<h2>9. Use of the app, writing issue data during a release</h2>
+<p>When a user acts in a panel, for example to make a release, Regnition writes data back into your Jira issues.</p>
+<h3>Data processed</h3>
+<p>The app writes fix versions, field values, links and comments into the issues concerned. These entries are recorded in the normal Jira issue history, including which user made the change.</p>
+<h3>Purpose</h3>
+<p>The data is written so that the release and its traceability are recorded in Jira itself.</p>
+<h3>Legal basis</h3>
+<p>The legal basis is the same as in section 8 and is set by your organisation as controller.</p>
+<h3>Recipients</h3>
+<p>There are no recipients outside your Atlassian site.</p>
+<h3>Storage period</h3>
+<p>The written data becomes normal Jira data. It is kept and deleted according to your organisation's own Jira retention rules.</p>
+
+<h2>10. Data security</h2>
+<p>Regnition runs entirely on Atlassian Forge. Forge apps run inside Atlassian's infrastructure, so the security controls of Atlassian Cloud apply to the app as well.</p>
+<p>The app acts with the Jira permissions of the user who works with it. A user can only see and change through Regnition what Jira already allows that user to see and change.</p>
+<p>Regnition does not log personal data and does not export data from your site.</p>
+
+<h2>11. Support and troubleshooting</h2>
+<p>When your organisation reports a problem, we may need to look into it. Depending on the case, we look at the technical logs of the app in Atlassian's developer console, or at the affected issues in your Jira site with access your organisation grants us.</p>
+<h3>Data processed</h3>
+<p>Atlassian records these technical logs for every Forge app, and they stay with Atlassian. We only look at them to find and fix a problem. The technical logs show when the app ran, whether an error occurred, and the IDs of the issues concerned. They contain no issue content, such as titles, descriptions, comments or names. Where your organisation grants us access to look at issues directly, we see the same issue data as described in section 8, which can include names.</p>
+<h3>Purpose</h3>
+<p>The data is used only to find and fix the reported problem.</p>
+<h3>Legal basis</h3>
+<p>We act on your organisation's instructions as a processor under Art. 28 GDPR. Your organisation's legal basis is the same as in section 8.</p>
+<h3>Recipients</h3>
+<p>Only the developer working on the case sees the data. It is not passed on to anyone else.</p>
+<h3>Storage period</h3>
+<p>We do not copy issue data out of your site. Atlassian keeps app logs for a limited period set by Atlassian.</p>
+
+<h2>12. Software components and third-party content</h2>
+<p>Regnition uses only the Atlassian Forge platform and Atlassian's interfaces to Jira. It does not embed third-party content, tracking tools or analytics services, and it does not call any external service.</p>
+
+<h2>13. Uninstalling the app</h2>
+<p>When the app is uninstalled, the data it wrote into your issues stays in Jira as normal issue data. Nothing remains with us, because we do not keep copies of your data.</p>
+
+<h2>14. Our processors</h2>
+<p>We do not use processors for Regnition. Atlassian hosts your site and the app under your organisation's own agreement with Atlassian.</p>
+
+<h2>15. Contact</h2>
+<p>For questions about data protection or security, please contact us at <a href="mailto:regnition.support@gmail.com">regnition.support@gmail.com</a>. The same address is used for support and issues.</p>
+
+<h2>16. Definitions</h2>
+<p>Personal data means any information relating to an identified or identifiable natural person, as defined in Art. 4 No. 1 GDPR.</p>
+<p>Processing means any operation performed on personal data, such as reading, displaying, changing or storing it, as defined in Art. 4 No. 2 GDPR.</p>
+<p>Controller means the body that decides on the purposes and means of processing, as defined in Art. 4 No. 7 GDPR.</p>
+<p>Processor means a body that processes personal data on behalf of the controller, as defined in Art. 4 No. 8 GDPR.</p>
+
+<h2>17. Changes to this statement</h2>
+<p>We will update this statement when the app changes in a way that affects how it handles data. The current version is always available behind the Data Security and Privacy link in the app.</p>
+
+<h2>18. This website</h2>
+<p>This website is hosted on GitHub Pages, a service of GitHub, Inc. When you open a page, GitHub processes your IP address and technical data of your request in order to deliver the page and keep the service secure. The legal basis is our legitimate interest in providing this website under Art. 6 (1) (f) GDPR. GitHub may process this data in the United States. Details are in GitHub's privacy statement.</p>
+<p>This website uses no cookies, no analytics and no tracking tools, and it does not load fonts or scripts from other providers.</p></main>
+<footer><div class="wrap"><a href="privacy.html">DATA_SECURITY_AND_PRIVACY</a><a href="imprint.html">IMPRINT</a>CONTACT <a href="mailto:regnition.support@gmail.com">regnition.support@gmail.com</a></div></footer></body></html>
