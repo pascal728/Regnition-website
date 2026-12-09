@@ -40,14 +40,131 @@ footer .wrap{max-width:960px;margin:0 auto;padding:18px 24px;font-family:ui-mono
 footer a{color:var(--mut);margin-right:18px}
 .founders{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}@media(max-width:620px){.founders{grid-template-columns:1fr}}
 .founders .card{display:flex;flex-direction:column;min-height:190px}.founders .card p:last-child{margin-top:auto!important;padding-top:12px}
+
+.rg-top{padding-bottom:30px}
+.rg-formula{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;margin:18px 0 6px;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.rg-formula b{color:#3a4a45;font-weight:400}.rg-formula em{font-style:normal;color:var(--lime)}
+.rg-modules{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.rg-mod{border:1px solid var(--line);background:var(--panel);padding:22px;position:relative;text-decoration:none;color:var(--txt);display:flex;flex-direction:column}
+.rg-mod .tag{position:absolute;top:-10px;left:16px;background:var(--bg);padding:0 8px;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.12em;color:var(--teal)}
+.rg-mod h3{font-family:ui-monospace,Menlo,monospace;font-size:24px;margin:6px 0 8px;color:var(--lime)}
+.rg-mod p{color:var(--mut);margin:0 0 14px;font-size:15px}
+.rg-mod.live{border-color:var(--lime)}.rg-mod.live:hover{background:#151f1b}
+.rg-go{margin-top:auto;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.rg-mod.soon{opacity:.6}.rg-mod.soon .tag{color:var(--mut)}.redact{color:#3a4a45!important;letter-spacing:-.05em}
+.telos-band{border-top:1px solid var(--lime);margin-top:40px;padding-top:26px;position:relative}
+.band-head{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline;font-size:12px;letter-spacing:.14em;color:var(--mut)}
+.band-head b{font-size:20px;color:var(--lime);letter-spacing:.2em}
+.band-h1{font-size:clamp(28px,4.6vw,42px)!important}
+.shared{border-top:1px solid var(--line);margin-top:50px}
 </style></head><body>
-<header><div class="wrap"><a class="logo" href="index.html">REGNITION</a><nav><a href="index.html">Product</a></nav></div></header>
-<main class=""><div class="boot" id="boot">&gt; </div>
-<h1>Build medical software fast. <em>Stay audit-ready</em> the whole way.</h1>
-<p class="lead">When your software is a medical device, regulators want proof. What must it do, how did you build it, how did you test it, and what changed in each version? Most teams keep that proof by hand in Jira and spreadsheets. Regnition keeps it for you, inside the Jira you already use.</p>
+<header><div class="wrap"><a class="logo" href="index.html">REGNITION</a><nav><a href="#telos">Telos</a></nav></div></header>
+<main class=""><section id="regnition" class="rg-top">
+<div class="boot" id="boot">&gt; </div>
+<div class="rg-formula mono"><span>regulatory</span><b>+</b><span>cognition</span><b>=</b><em>regnition</em></div>
+<h1>Your regulatory system, <em>understood</em>.</h1>
+<p class="lead">A regulated company answers to several rulebooks at once. Product quality, information security and data protection each ask for their own proof. Which suppliers handle your data and how they were checked, which safeguards protect it, which risks you accepted, and who approved each change. Most teams keep that proof by hand in tickets, documents and spreadsheets, one silo per rulebook, and one missed link stays hidden until an auditor finds it.</p>
+<p class="lead">Now AI agents write code and change processes in minutes, far faster than anyone can keep up. Regnition keeps the proof for you. It understands how your obligations, evidence and changes connect across the whole company, and puts people and AI agents through the same check.</p>
+<h2>MODULES</h2>
+<div class="rg-modules">
+<a class="rg-mod live" href="#telos"><span class="tag">MODULE 01 · LIVE</span><h3>Telos</h3><p>Design control for medical device software. Every user need, requirement, design and test traced to the intended purpose, inside Jira.</p><span class="rg-go mono">Explore Telos &darr;</span></a>
+<div class="rg-mod soon"><span class="tag">MODULE 02 · COMING</span><h3 class="redact" aria-label="Name not yet public">&#9619;&#9619;&#9619;&#9619;&#9619;&#9619;&#9619;&#9619;&#9619;</h3><p>A further part of the regulated system, built on the same network.</p></div>
+<div class="rg-mod soon"><span class="tag">MODULE 03 · COMING</span><h3 class="redact" aria-label="Name not yet public">&#9619;&#9619;&#9619;&#9619;&#9619;&#9619;&#9619;</h3><p>A further part of the regulated system, built on the same network.</p></div>
+</div>
+</section>
+<section id="telos" class="telos-band">
+<div class="band-head mono"><span>MODULE 01</span><b>TELOS</b><span>DESIGN CONTROL FOR SAMD</span></div>
+<h1 class="band-h1">Build medical software fast. <em>Stay audit-ready</em> the whole way.</h1>
+<p class="lead">When your software is a medical device, regulators want proof. What must it do, how did you build it, how did you test it, and what changed in each version? Most teams keep that proof by hand in Jira and spreadsheets. Telos keeps it for you, inside the Jira you already use.</p>
 <div class="chips"><span class="chip">For SaMD and AI medical devices</span><span class="chip">Runs inside your Jira</span><span class="chip">Built on Atlassian Forge</span></div>
 <div class="stats"><div class="stat"><b>ISO 13485</b><span>Proven in real audits</span></div><div class="stat"><b>IEC 62304</b><span>Trace from user need to test</span></div><div class="stat"><b>0 bytes</b><span>Leave your Atlassian cloud</span></div></div>
 <div class="cta"><a class="btn fill" href="mailto:regnition.support@gmail.com">Get in touch &rarr;</a><a class="btn line" href="privacy.html">Data security</a></div>
+<h2>WHY_TELOS</h2>
+<p class="telos-lead"><span class="telos-word">télos</span> is Greek for purpose. Every medical device starts with its intended purpose, and every user need, requirement, design and test has to lead back to it. Telos, the first Regnition module, keeps that network whole inside your Jira. When something changes, you see exactly what it touches.</p>
+<div class="telos-graph">
+<canvas id="telosCanvas" aria-label="Animated illustration of a design control network around the intended purpose of a device" role="img"></canvas>
+<div class="telos-status mono" id="telosStatus">&gt; TRACE INTACT</div>
+<div class="telos-legend mono"><span><i style="background:#c4f54a"></i>Intended purpose</span><span><i style="background:#e8f7b8"></i>User need</span><span><i style="background:#5fe0c8"></i>Requirement</span><span><i style="background:#3f9e8e"></i>Design</span><span><i style="background:#8a9a95"></i>Test</span></div>
+</div>
+<style>
+.telos-lead{font-size:17px;color:var(--mut);max-width:720px}
+.telos-word{color:var(--lime);font-family:ui-monospace,Menlo,monospace}
+.telos-graph{position:relative;border:1px solid var(--line);background:radial-gradient(ellipse at center,rgba(196,245,74,.06),transparent 60%),var(--panel);margin:22px 0 10px}
+#telosCanvas{display:block;width:100%;height:440px}
+.telos-status{position:absolute;left:16px;top:12px;font-size:12px;letter-spacing:.12em;color:var(--teal)}
+.telos-legend{display:flex;flex-wrap:wrap;gap:16px;padding:10px 16px;border-top:1px solid var(--line);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.telos-legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:middle}
+@media(max-width:620px){#telosCanvas{height:340px}.telos-status{position:static;font-size:10px;letter-spacing:.08em;line-height:1.5;padding:10px 14px;min-height:3.6em;border-bottom:1px solid var(--line)}}
+</style>
+<script>
+(function(){
+const cv=document.getElementById('telosCanvas'),st=document.getElementById('telosStatus');if(!cv)return;
+const ctx=cv.getContext('2d');const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C={purpose:'#c4f54a',urs:'#e8f7b8',srs:'#5fe0c8',dd:'#3f9e8e',test:'#8a9a95',edge:'rgba(95,224,200,.16)',hot:'#c4f54a'};
+let W=0,H=0,nodes=[],edges=[],t0=performance.now();
+function rnd(a,b){return a+Math.random()*(b-a)}
+function add(type,ring,ang,r){const n={type,ring,ang,r,ph:rnd(0,6.28),sp:rnd(.15,.35),born:performance.now(),heat:0,id:nodes.length};nodes.push(n);return n}
+function link(a,b){const e={a,b,heat:0};edges.push(e);return e}
+function build(){nodes=[];edges=[];
+ const P=add('purpose',0,0,13);
+ const nU=6,urs=[];for(let i=0;i<nU;i++){const u=add('urs',1,i/nU*6.283+rnd(-.15,.15),6.5);urs.push(u);link(u,P)}
+ const srs=[];urs.forEach((u,i)=>{const k=2+(i%2);for(let j=0;j<k;j++){const s=add('srs',2,u.ang+(j-(k-1)/2)*.32+rnd(-.06,.06),5);srs.push(s);link(s,u)}});
+ [2,7,11].forEach(i=>{if(srs[i]&&srs[i+1])link(srs[i],srs[i+1])});
+ srs.forEach((s,i)=>{if(i%2==0){const d=add('dd',3,s.ang+rnd(-.12,.12),4);link(d,s)}
+  const k=1+(i%3==0?1:0);for(let j=0;j<k;j++){const x=add('test',3.7,s.ang+(j-(k-1)/2)*.16+rnd(-.05,.05),3.2);link(x,s)}});
+}
+function resize(){const d=window.devicePixelRatio||1,r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+function pos(n,t){if(n.ring===0)return[W/2,H/2];const R=Math.min(W,H)*0.118*n.ring*(W>H*1.4?1:0.95);const sx=W>H?Math.min(1.55,W/H*0.85):1;
+ const wob=reduce?0:Math.sin(t*n.sp+n.ph)*0.03;const rr=R*(1+(reduce?0:Math.sin(t*n.sp*0.7+n.ph)*0.025));
+ return[W/2+Math.cos(n.ang+wob)*rr*sx,H/2+Math.sin(n.ang+wob)*rr]}
+const pulses=[];
+function spawnPulse(){const e=edges[Math.floor(Math.random()*edges.length)];pulses.push({e,p:0,sp:rnd(.004,.009)})}
+// change cycle
+let phase='idle',phaseT=0,wave=[],seed=null;
+function neighbors(n){return edges.filter(e=>e.a===n||e.b===n)}
+function startChange(){const srs=nodes.filter(n=>n.type==='srs');seed=srs[Math.floor(Math.random()*srs.length)];
+ // BFS limited: up to purpose, down to dd/tests, one hop sideways
+ const seen=new Set([seed]);wave=[{n:seed,d:0,via:null}];let q=[{n:seed,d:0}];
+ while(q.length){const {n,d}=q.shift();if(d>=3||n.type==='purpose')continue;neighbors(n).forEach(e=>{const m=e.a===n?e.b:e.a;if(seen.has(m))return;
+  if(n.type==='srs'&&m.type==='srs'&&d>0)return; seen.add(m);wave.push({n:m,d:d+1,via:e});q.push({n:m,d:d+1})})}
+ phase='change';phaseT=performance.now();
+ const c={urs:0,dd:0,test:0,srs:0};wave.forEach(w=>{if(c[w.n.type]!==undefined&&w.n!==seed)c[w.n.type]++});
+ const parts=[];if(c.urs)parts.push(c.urs+' USER NEED'+(c.urs>1?'S':''));if(c.srs)parts.push(c.srs+' REQUIREMENT'+(c.srs>1?'S':''));if(c.dd)parts.push(c.dd+' DESIGN'+(c.dd>1?'S':''));if(c.test)parts.push(c.test+' TEST'+(c.test>1?'S':''));
+ st.style.color=C.hot;st.textContent='> CHANGE PLANNED · IMPACT '+parts.join(' · ');}
+function grow(){const srs=nodes.filter(n=>n.type==='srs');const s=srs[Math.floor(Math.random()*srs.length)];const x=add('test',3.7,s.ang+rnd(-.2,.2),3.2);x.born=performance.now();x.heat=1;const e=link(x,s);e.heat=1;
+ st.style.color=C.srs;st.textContent='> NEW TEST LINKED · TRACE GROWS';
+ if(nodes.filter(n=>n.type==='test').length>30){const old=nodes.find(n=>n.type==='test');old.dying=performance.now()}}
+let lastChange=performance.now()-3500,lastGrow=performance.now();
+function frame(now){const t=(now-t0)/1000;ctx.clearRect(0,0,W,H);
+ if(!reduce){
+  if(phase==='idle'&&now-lastChange>7000){startChange();lastChange=now}
+  if(phase==='change'){const el=(now-phaseT)/1000;wave.forEach(w=>{if(el>w.d*0.45){w.n.heat=Math.min(1,w.n.heat+0.08);if(w.via)w.via.heat=Math.min(1,w.via.heat+0.08)}});
+   if(el>3.2&&el<3.3){st.style.color=C.srs;st.textContent='> EACH ONE REVIEWED · TRACE INTACT'}
+   if(el>5){phase='idle'}}
+  if(phase==='idle'&&now-lastGrow>11000&&now-lastChange>2500){grow();lastGrow=now}
+  if(Math.random()<0.06)spawnPulse();
+ }
+ // remove dying
+ nodes.filter(n=>n.dying&&now-n.dying>1200).forEach(n=>{edges=edges.filter(e=>e.a!==n&&e.b!==n)});nodes=nodes.filter(n=>!(n.dying&&now-n.dying>1200));
+ // edges
+ edges.forEach(e=>{const[a1,a2]=pos(e.a,t),[b1,b2]=pos(e.b,t);ctx.strokeStyle=e.heat>0.02?`rgba(196,245,74,${0.15+e.heat*0.7})`:C.edge;ctx.lineWidth=e.heat>0.02?1.4:1;
+  ctx.beginPath();ctx.moveTo(a1,a2);ctx.lineTo(b1,b2);ctx.stroke();if(phase!=='change')e.heat*=0.97});
+ // pulses travel toward the purpose
+ for(let i=pulses.length-1;i>=0;i--){const p=pulses[i];p.p+=p.sp*16;if(p.p>=1||!edges.includes(p.e)){pulses.splice(i,1);continue}
+  const[a1,a2]=pos(p.e.a,t),[b1,b2]=pos(p.e.b,t);const x=a1+(b1-a1)*p.p,y=a2+(b2-a2)*p.p;ctx.fillStyle='rgba(95,224,200,.75)';ctx.beginPath();ctx.arc(x,y,1.6,0,6.283);ctx.fill()}
+ // nodes
+ nodes.forEach(n=>{const[x,y]=pos(n,t);let s=n.r;const age=(now-n.born)/600;if(age<1)s*=Math.max(0,age);if(n.dying)s*=Math.max(0,1-(now-n.dying)/1200);
+  if(n.type==='purpose'){const g=1+(reduce?0:Math.sin(t*1.6)*0.12);ctx.fillStyle='rgba(196,245,74,.10)';ctx.beginPath();ctx.arc(x,y,s*3.2*g,0,6.283);ctx.fill();ctx.fillStyle='rgba(196,245,74,.18)';ctx.beginPath();ctx.arc(x,y,s*1.9*g,0,6.283);ctx.fill()}
+  if(n.heat>0.02){ctx.fillStyle=`rgba(196,245,74,${0.25*n.heat})`;ctx.beginPath();ctx.arc(x,y,s*2.6,0,6.283);ctx.fill()}
+  ctx.fillStyle=n.heat>0.3&&n.type!=='purpose'?C.hot:C[n.type];ctx.beginPath();ctx.arc(x,y,s,0,6.283);ctx.fill();
+  if(n.type==='test'){ctx.strokeStyle='rgba(11,16,15,.9)';ctx.lineWidth=1;ctx.stroke()}
+  if(phase!=='change')n.heat*=0.97;
+  });
+ if(!reduce)requestAnimationFrame(frame)}
+build();resize();window.addEventListener('resize',()=>{resize();if(reduce)frame(performance.now())});requestAnimationFrame(frame);
+})();
+</script>
+
 <h2>THE_PROBLEM</h2>
 <div class="grid">
 <div class="card"><span class="tag">PROOF</span><h3>Every feature needs a paper trail</h3><p>For a medical device, it is not enough that the software works. You must show that every user need became a requirement, every requirement was designed and tested, and every change was reviewed.</p></div>
@@ -56,10 +173,10 @@ footer a{color:var(--mut);margin-right:18px}
 </div>
 <h2>IN_PLAIN_WORDS</h2>
 <div class="term"><span class="k">design control</span> &nbsp;the documented chain from a user need to a requirement, a design and a test<br><span class="k">traceability</span> &nbsp;being able to follow that chain in both directions, for every version<br><span class="k">change control</span> &nbsp;proof that every change was assessed before it was made<br><span class="k">release</span> &nbsp;the frozen set of everything that shipped in one version</div>
-<p>Standards such as ISO 13485 and IEC 62304 ask for exactly this. Regnition turns it from a manual chore into something that happens while your team works.</p>
-<h2>HOW_REGNITION_HELPS</h2>
+<p>Standards such as ISO 13485 and IEC 62304 ask for exactly this. Telos turns it from a manual chore into something that happens while your team works.</p>
+<h2>HOW_TELOS_HELPS</h2>
 <div class="grid">
-<div class="card"><span class="tag">CHANGE</span><h3>Every change knows its impact</h3><p>When someone plans a change, Regnition shows which requirements, designs and tests it touches and asks for a decision on each. Nothing drifts silently.</p></div>
+<div class="card"><span class="tag">CHANGE</span><h3>Every change knows its impact</h3><p>When someone plans a change, Telos shows which requirements, designs and tests it touches and asks for a decision on each. Nothing drifts silently.</p></div>
 <div class="card"><span class="tag">TRACE</span><h3>The trail builds itself</h3><p>Requirements, designs and tests are created from the right place and linked as they are written. The audit trail grows with the work instead of being rebuilt before the audit.</p></div>
 <div class="card"><span class="tag">BUGS</span><h3>Bugs land where they belong</h3><p>Every bug is tied to the requirement it breaks and the version it was found in. Your risk picture stays honest instead of getting lost in a backlog.</p></div>
 <div class="card"><span class="tag">RELEASE</span><h3>Releases you can defend</h3><p>One step collects, checks and versions everything that ships. What was released, why, and how it was tested is answered before anyone asks.</p></div>
@@ -68,11 +185,12 @@ footer a{color:var(--mut);margin-right:18px}
 <p>Software is no longer written only by people. AI agents draft requirements, write code and open tickets, and regulated teams need the same control over that work as over their own. Regnition is built to become that control layer.</p>
 <div class="grid">
 <div class="card"><span class="tag">ROADMAP</span><h3>A quality gate for requirements</h3><p>Every new requirement is checked before it enters the system. Is it clear, is it testable, is it linked to a user need? Weak requirements are stopped at the door, not found in the audit.</p></div>
-<div class="card"><span class="tag">ROADMAP</span><h3>Agents under design control</h3><p>AI agents connect to Regnition and pass the same gate as humans. Their changes arrive reviewed, traced and versioned, so a team can let agents build without losing the evidence.</p></div>
+<div class="card"><span class="tag">ROADMAP</span><h3>Agents under design control</h3><p>AI agents connect to Telos and pass the same gate as humans. Their changes arrive reviewed, traced and versioned, so a team can let agents build without losing the evidence.</p></div>
 </div>
-<h2>WHERE_IS_MY_DATA</h2>
+</section>
+<section class="shared"><h2>WHERE_IS_MY_DATA</h2>
 <p>In your own Jira, and nowhere else. Regnition runs on Atlassian Forge inside your Atlassian site. It has no server, database or storage of its own, it sends no ticket content to us or anyone else, and it uses no tracking or analytics. Read the full <a href="privacy.html">data security and privacy statement</a>.</p>
-<h2>GET_IN_TOUCH</h2>
+<h2 id="contact">GET_IN_TOUCH</h2>
 <p>Regnition is currently used together with selected teams. If you want to learn more or try it in your own Jira, write to us.</p>
 <div class="grid founders" style="margin:22px 0">
 <div class="card"><span class="tag">FOUNDER</span><h3>Christoph Herbert</h3><p>HealthTech Builder &amp; Fractional CRO + CPO<br><span class="mono" style="color:var(--mut);font-size:13px">Startups &amp; Scale-ups │ SaMD, AIaMD, DiGA, DTx</span></p><p style="margin-top:12px"><a class="mono" href="https://www.linkedin.com/in/christophherbert/" target="_blank" rel="noopener">LINKEDIN &rarr;</a></p></div>
@@ -80,7 +198,7 @@ footer a{color:var(--mut);margin-right:18px}
 </div>
 <div class="cta"><a class="btn fill" href="mailto:regnition.support@gmail.com">Contact us &rarr;</a></div>
 <script>
-(function(){var t="INITIALIZING DESIGN_CONTROL_ENGINE...",e=document.getElementById("boot"),i=0;
+(function(){var t="INITIALIZING REGULATORY_COGNITION...",e=document.getElementById("boot"),i=0;
 function s(){if(i<=t.length){e.textContent="> "+t.slice(0,i++);setTimeout(s,45)}}s();})();
-</script></main>
+</script></section></main>
 <footer><div class="wrap"><a href="privacy.html">DATA_SECURITY_AND_PRIVACY</a><a href="imprint.html">IMPRINT</a>CONTACT <a href="mailto:regnition.support@gmail.com">regnition.support@gmail.com</a></div></footer></body></html>
